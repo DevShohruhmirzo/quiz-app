@@ -2,6 +2,9 @@
 
 Interactive quiz app on HTML, CSS, JavaScript and more — built with React Router, with results, answer review and confetti.
 
+🔗 **Live demo:** [quiz-app-theta-three-65.vercel.app](https://quiz-app-theta-three-65.vercel.app)
+
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
 
 ## ✨ Features
